@@ -1,8 +1,29 @@
 aid: mainspring-energy
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mainspring-energy.png
 name: Mainspring Energy
-description: Mainspring Energy is a company surfaced as a portfolio company of dcvc, general-catalyst
-  and added to the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the
-  enrichment pipeline.
+description: >-
+  Mainspring Energy is a power generation company that designs and manufactures
+  the Linear Generator, a fuel-flexible, dispatchable distributed power system
+  that converts natural gas, biogas, propane, or hydrogen directly into
+  electricity through a low-temperature, flameless reaction. The modular,
+  factory-built systems deliver firm, flexible onsite power with near-zero NOx
+  emissions and roughly 46% electrical efficiency across deployment scales,
+  targeting data centers, utilities, enterprises, and industrial operations.
+  Mainspring is a venture-backed hardware and energy-infrastructure company
+  (backed by DCVC and General Catalyst) and does not currently publish a public
+  API, developer portal, or SDK; this profile is maintained in the API
+  Evangelist network as a company record.
 url: https://raw.githubusercontent.com/api-evangelist/mainspring-energy/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -13,12 +34,33 @@ x-tier: stub
 x-tier-reason: portfolio-lead
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-20'
 tags:
 - Company
+- Energy
+- Power Generation
+- Clean Energy
+- Distributed Energy
+- Linear Generator
+- Data Center Power
+- Hardware
 apis: []
+common:
+- type: DomainSecurity
+  url: security/mainspring-energy-domain-security.yml
+- type: Website
+  url: https://www.mainspringenergy.com/
+- type: Blog
+  url: https://www.mainspringenergy.com/news-perspectives
+- type: Support
+  url: https://www.mainspringenergy.com/contact
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
 - FN: APIs.json
   email: info@apis.io
+x-enrichment:
+  date: '2026-07-20'
+  status: minimal
+  artifacts_added: 1
+  pass: local-v1
